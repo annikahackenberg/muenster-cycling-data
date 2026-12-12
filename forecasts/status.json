@@ -1,10 +1,10 @@
 {
-  "checked_on": "2026-12-11",
+  "checked_on": "2026-12-12",
   "warnings": [
     "Forecasts for Kanalpromenade, Abschnitt 6 were on average +16% off (23 days of the last 28): the level of the site may have shifted, or its counts are wrong."
   ],
   "actions": [
-    "Check the site on the explore page; add a real outage to SITE_FAULTS in sites.py. If it needs nothing done, add CheckedWarning(\"site_bias\", \"300037936\", \"2026-12-11\", \"<result>\") to CHECKED_WARNINGS in monitoring.py (with covers_until=\"<day>\" for a known cause that lasts)."
+    "Check the site on the explore page; add a real outage to SITE_FAULTS in sites.py. If it needs nothing done, add CheckedWarning(\"site_bias\", \"300037936\", \"2026-12-12\", \"<result>\") to CHECKED_WARNINGS in monitoring.py (with covers_until=\"<day>\" for a known cause that lasts)."
   ],
   "checked_warnings": [
     "Forecasts for Grevener Stra\u00dfe were on average -16% off (23 days of the last 28): the level of the site may have shifted, or its counts are wrong. Checked on 2026-11-19 (covering the days up to 2026-12-14): probably a detour around the counter during building works; the counter itself is taken to work."
